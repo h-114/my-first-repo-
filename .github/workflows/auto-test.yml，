@@ -1,1 +1,8 @@
-name: AutoTest，on: push，jobs: test: runs-on: ubuntu-latest，steps: - uses: actions/checkout@v4，- run: echo "
+name: AutoTest
+on: push
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "自动化测试成功"
